@@ -5,6 +5,8 @@ VisualStudioVersion = 17.13.35828.75 d17.13
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lab2_Selivanov_Belyev_ISP233", "Lab2_Selivanov_Belyev_ISP233.csproj", "{67492EB4-DACD-483D-8A2A-694E41A5F86B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IF_ELSE", "..\IF_ELSE\IF_ELSE.csproj", "{B6770F96-15A6-4109-B70E-C47E74DDDDBA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{67492EB4-DACD-483D-8A2A-694E41A5F86B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{67492EB4-DACD-483D-8A2A-694E41A5F86B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{67492EB4-DACD-483D-8A2A-694E41A5F86B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B6770F96-15A6-4109-B70E-C47E74DDDDBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6770F96-15A6-4109-B70E-C47E74DDDDBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6770F96-15A6-4109-B70E-C47E74DDDDBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6770F96-15A6-4109-B70E-C47E74DDDDBA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
